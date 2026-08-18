@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Historic Place</string>
+
+    <string name="title_wall">Great Wall of China</string>
+
+    <string name="desc_wall">
+        The Great Wall of China is one of the most remarkable architectural
+        achievements in the world. It was built over several dynasties to
+        protect ancient China from invasions. Stretching over thousands of
+        kilometers, the wall is a symbol of strength, perseverance, and
+        historical significance.
+    </string>
+
+    <string name="link_wall">https://en.wikipedia.org/wiki/Great_Wall_of_China</string>
+</resources>
